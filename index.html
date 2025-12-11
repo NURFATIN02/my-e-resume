@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>E-Resume | Home</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #e7f4ff; 
+    margin: 0;
+    background-image: url('blue.jpg');
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+header {
+    background: #6bbcff; 
+    padding: 20px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+header h1 {
+    text-shadow: 0 0 10px white;
+}
+
+nav {
+    background: #4da6ff; 
+    padding: 12px;
+    text-align: center;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    margin: 0 15px;
+    font-weight: bold;
+    background:#8dccff;
+    padding: 8px 14px;
+    border-radius: 20px;
+    transition: 0.3s;
+    border: 2px solid white;
+}
+
+nav a:hover {
+    background-color: #b6ddff;
+    transform: scale(1.1);
+    box-shadow: 0 0 10px #fff;
+}
+
+
+.container {
+    max-width: 850px;
+    margin: auto;
+    background: linear-gradient(135deg, #f0f8ff, #dff0ff);
+    margin-top: 40px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px #b6ddff;
+    transition: 0.4s ease-in-out;
+}
+
+.container:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 25px #a7d6ff;
+}
+
+img {
+    width: 180px;
+    display: block;
+    margin: auto;
+    border-radius: 10px;
+    border: 3px solid #79baff;
+    transition: transform 0.3s ease;
+    animation: float 4s ease-in-out infinite;
+}
+
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-8px); }
+    100% { transform: translateY(0px); }
+}
+
+img:hover {
+    transform: scale(1.2);
+}
+
+h2 {
+    text-align: center;
+    color: #4da6ff; 
+    margin-top: 15px;
+    text-shadow: 0 0 8px #cce8ff;
+}
+
+p {
+    text-align: justify;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.audio-box {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background: #6bbcff;
+    color: white;
+    margin-top: 40px;
+    box-shadow: 0 -3px 8px rgba(0,0,0,0.2);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <marquee><h1>Welcome to My E-Resume</h1></marquee>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About Me</a>
+    <a href="education.html">Education</a>
+    <a href="skills.html">Skills</a>
+    <a href="experience.html">Experience</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<div class="container">
+    <img src="myself.jpg" alt="Profile Photo">
+
+    <h2>Hello & Welcome!</h2>
+    <p>Welcome to my E-Resume, a space where I showcase my professional journey, skills, and personal strengths...</p>
+
+    <div class="audio-box">
+        <audio controls>
+            <source src="instrumental.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+</div>
+
+<footer>
+    © 2025 | My E-Resume | Nur Fatin Hannani
+</footer>
+
+</body>
+</html>

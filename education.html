@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Education</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #e7f4ff; 
+    margin: 0;
+    background-image: url('blue.jpg');
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+}
+
+/* OVERLAY BELAKANG – TIDAK HALANG ELEMENT */
+body:before {
+    content: "";
+    position: fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background: rgba(220, 235, 255, 0.75);
+    z-index:-1;
+}
+
+/* Pastikan link boleh klik dalam table */
+td a {
+    display: inline-block;
+    position: relative;
+}
+
+header {
+    background: #5aa6f7;
+    padding: 20px;
+    text-align: center;
+    color: white;
+    border-bottom: 5px solid #2e8ae6;
+}
+
+nav {
+    background: #2e8ae6;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    margin: 0 15px;
+    font-weight: bold;
+    padding: 8px 14px;
+    background: #5aa6f7;
+    border-radius: 20px;
+    transition: 0.3s;
+    border: 2px solid white;
+}
+
+nav a:hover {
+    background: white;
+    color: #2e8ae6;
+    border-color: #2e8ae6;
+}
+
+.main-container {
+    max-width: 1200px;
+    margin: auto;
+    margin-top: 40px;
+    display: flex;
+    gap: 30px;
+}
+
+.left-box {
+    flex: 1;
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 0 15px #a8cfff;
+}
+
+.left-box h2 {
+    text-align: center;
+    color: #2e8ae6;
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th {
+    background: #a8cfff;
+    color: #000;
+    padding: 12px;
+    font-size: 18px;
+}
+
+td {
+    background: #d9eaff;
+    padding: 15px;
+    vertical-align: top;
+    border-bottom: 2px solid white;
+}
+
+td img {
+    border: 3px solid #2e8ae6;
+    border-radius: 13px;
+}
+
+.right-box {
+    width: 40%;
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 0 15px #a8cfff;
+}
+
+.right-box h2 {
+    text-align: center;
+    color: #2e8ae6;
+    margin-bottom: 20px;
+}
+
+.extra-item {
+    background: #d9eaff;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px #c7ddff;
+    margin-bottom: 15px;
+}
+
+.extra-item b {
+    color: #145ea8;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background: #5aa6f7;
+    color: white;
+    margin-top: 40px;
+    border-top: 4px solid #2e8ae6;
+}
+</style>
+</head>
+
+<body>
+
+<header><h1>Education</h1></header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About Me</a>
+    <a href="education.html">Education</a>
+    <a href="skills.html">Skills</a>
+    <a href="experience.html">Experience</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+
+<div class="main-container">
+
+    <div class="left-box">
+        <h2>My Academic Background ✦</h2>
+
+        <table>
+            <tr>
+                <th>Year</th>
+                <th>Institution</th>
+                <th>Qualification</th>
+            </tr>
+
+            <tr>
+                <td>2023 - Present</td>
+                <td>
+               
+               <div style="text-align:center; position:relative; z-index:10;">
+               <center><img src="uitm.png" width="100"></center>
+               <b><a href="https://kedah.uitm.edu.my" target="_blank">Universiti Teknologi MARA (UiTM)</a></b>
+
+               <ul><li>Bachelor of Information Science (Hons.) Library Management</li></ul>
+                    <p style="text-align:justify;">
+                        I began my academic journey at UiTM Kedah in 2023, enrolled in the Library Management degree program under the Faculty of Information Science.
+                    </p>
+                </td>
+                <td>
+                    <ul>
+                        <li>Degree</li>
+                        <li>Current CGPA: 3.25</li>
+                    </ul>
+                </td>
+            </tr>
+
+            <tr>
+                <td>2016 - 2022</td>
+                <td>
+                    <center><img src="school.png" width="100"></center>
+                    <b>Sekolah Menengah Kebangsaan Tok Janggut</b>
+                    <p>Completed SPM and STPM with a strong academic foundation and leadership involvement.</p>
+                </td>
+                <td>
+                    <ul>
+                        <li>SPM / STPM</li>
+                        <li>SPM: 3A 2B 2C 1D</li>
+                        <li>STPM CGPA: 3.33</li>
+                    </ul>
+                </td>
+            </tr>
+
+            <tr>
+                <td>2010 - 2015</td>
+                <td>
+                    <center><img src="primary.jpeg" width="100"></center>
+                    <b>Sekolah Rendah Kebangsaan Kampong Tasek</b>
+                    <p>Completed primary school and UPSR at SK Kampung Tasek.</p>
+                </td>
+                <td>
+                    <ul>
+                        <li>UPSR</li>
+                        <li>UPSR: 2A 3B</li>
+                    </ul>
+                </td>
+            </tr>
+
+        </table>
+    </div>
+
+    <div class="right-box">
+        <h2>Extra-Curriculum ✦</h2>
+
+        <div class="extra-item">
+            <b>📚 Volunteer – Perpustakaan Sultan Badlishah (2025)</b><br>
+            Assisted in reading programs, book arrangement, and promoting library engagement.
+        </div>
+
+        <div class="extra-item">
+            <b>National Kesatria</b><br>
+            Developed discipline and strong teamwork through Kesatria involvement.
+        </div>
+
+        <div class="extra-item">
+            <b>Committee Member – Faculty Programs</b><br>
+            Involved in managing events and student engagement.
+        </div>
+
+        <div class="extra-item">
+            <b>Integrity and Anti-Corruption Course</b><br>
+            Educating the younger generation on the importance of integrity, ethics, and anti-corruption measures.
+        </div>
+
+    </div>
+
+</div>
+
+<footer>© 2025 | My E-Resume |Nur Fatin Hannani </footer>
+
+</body>
+</html>
